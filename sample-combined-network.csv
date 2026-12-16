@@ -1,0 +1,9 @@
+connection_name,connection_role,connection_company,connection_location,known_by_colleague,colleague_team
+Sam Sample,VP Operations,Northfield Devices Sample Co,"Indianapolis, United States",Alex Example,Sales
+Jordan Placeholder,Plant IT Manager,Northfield Devices Sample Co,"Chicago, United States",Riley Demo,Engineering
+Taylor Fictional,Director of Product,Lakeshore Controls (sample),"Hannover, Germany",Alex Example,Sales
+Morgan Mock,CTO,Harbor Point Instruments Sample Co,"Boston, United States",Casey Sample,Leadership
+Jamie Illustrative,IoT Platform Lead,Harbor Point Instruments Sample Co,"Munich, Germany",Riley Demo,Engineering
+Drew Demo,Procurement Manager,Bluewater Sensors Sample Co,"Rotterdam, Netherlands",Jordan Example,Sales
+Quinn Sample,CEO,Stonebridge Industrial (sample),"Dallas, United States",Casey Sample,Leadership
+Avery Placeholder,Senior Firmware Engineer,Copperline Robotics (sample),"Tokyo, Japan",Riley Demo,Engineering
